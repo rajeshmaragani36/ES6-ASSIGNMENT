@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>ES6 in Web Development</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+            background:#eef2f7;
+        }
+
+        /* NAVBAR */
+
+        .navbar{
+            background:#111827;
+            color:white;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 30px;
+            flex-wrap:wrap;
+        }
+
+        .nav-links{
+            display:flex;
+            gap:20px;
+        }
+
+        .nav-links a{
+            color:white;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#60a5fa;
+        }
+
+        /* CONTAINER */
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            margin-top:20px;
+        }
+
+        /* HERO SECTION */
+
+        .hero{
+            background:linear-gradient(to right,#2563eb,#7c3aed);
+            color:white;
+            padding:50px;
+            border-radius:15px;
+            text-align:center;
+        }
+
+        .hero p{
+            margin-top:15px;
+            line-height:1.8;
+        }
+
+        .button{
+            margin-top:20px;
+            padding:12px 25px;
+            border:none;
+            border-radius:10px;
+            background:white;
+            color:#2563eb;
+            cursor:pointer;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .button:hover{
+            background:#dbeafe;
+            transform:scale(1.05);
+        }
+
+        /* GRID SECTION */
+
+        .grid-layout{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:20px;
+            margin-top:30px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card h2{
+            color:#2563eb;
+            margin-bottom:15px;
+        }
+
+        .card p,
+        .card li{
+            line-height:1.8;
+        }
+
+        /* TABLE */
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:15px;
+        }
+
+        table th{
+            background:#2563eb;
+            color:white;
+        }
+
+        table th,
+        table td{
+            border:1px solid #ccc;
+            padding:12px;
+            text-align:center;
+        }
+
+        /* FLEXBOX SECTION */
+
+        .flex-section{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+            margin-top:30px;
+        }
+
+        .flex-box{
+            flex:1;
+            min-width:250px;
+            background:white;
+            padding:20px;
+            border-radius:15px;
+            box-shadow:0 5px 10px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .flex-box:hover{
+            transform:scale(1.03);
+        }
+
+        .flex-box h2{
+            color:#7c3aed;
+            margin-bottom:10px;
+        }
+
+        /* CODE BOX */
+
+        .code-box{
+            background:#f4f4f4;
+            padding:20px;
+            border-radius:10px;
+            overflow:auto;
+            margin-top:15px;
+        }
+
+        /* FOOTER */
+
+        .footer{
+            background:#111827;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px){
+
+            .navbar{
+                flex-direction:column;
+                gap:10px;
+            }
+
+            .hero{
+                padding:30px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+
+        <h2>ES6 Assignment</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Examples</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container">
+
+        <!-- HERO SECTION -->
+
+        <div class="hero">
+
+            <h1>Assignment on ES6 in Web Development</h1>
+
+            <p>
+                Learn modern JavaScript ES6 features such as
+                arrow functions, template literals, promises,
+                classes, and modern syntax.
+            </p>
+
+            <button class="button">
+                Explore ES6
+            </button>
+
+        </div>
+
+        <!-- GRID SECTION -->
+
+        <div class="grid-layout">
+
+            <!-- STUDENT DETAILS -->
+
+            <div class="card">
+
+                <h2>Student Details</h2>
+
+                <p><b>Name:</b> __________________</p>
+                <p><b>Roll No:</b> _______________</p>
+                <p><b>Course:</b> ________________</p>
+                <p><b>Date:</b> __________________</p>
+
+            </div>
+
+            <!-- INTRODUCTION -->
+
+            <div class="card">
+
+                <h2>Introduction</h2>
+
+                <p>
+                    ES6 (ECMAScript 2015) is a modern version of
+                    JavaScript introduced to improve coding with
+                    cleaner syntax and powerful features. It helps
+                    developers build faster and more efficient
+                    web applications.
+                </p>
+
+            </div>
+
+            <!-- OBJECTIVES -->
+
+            <div class="card">
+
+                <h2>Objectives</h2>
+
+                <ul>
+                    <li>Understand ES6 concepts</li>
+                    <li>Learn modern JavaScript syntax</li>
+                    <li>Use arrow functions</li>
+                    <li>Understand template literals</li>
+                    <li>Build responsive web applications</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <div class="card" style="margin-top:30px;">
+
+            <h2>Important ES6 Features</h2>
+
+            <table>
+
+                <tr>
+                    <th>Feature</th>
+                    <th>Description</th>
+                </tr>
+
+                <tr>
+                    <td>let & const</td>
+                    <td>Block scoped variable declarations.</td>
+                </tr>
+
+                <tr>
+                    <td>Arrow Functions</td>
+                    <td>Short syntax for functions.</td>
+                </tr>
+
+                <tr>
+                    <td>Template Literals</td>
+                    <td>Easy string formatting using backticks.</td>
+                </tr>
+
+                <tr>
+                    <td>Classes</td>
+                    <td>Supports object-oriented programming.</td>
+                </tr>
+
+                <tr>
+                    <td>Promises</td>
+                    <td>Handles asynchronous operations.</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- FLEXBOX SECTION -->
+
+        <div class="flex-section">
+
+            <div class="flex-box">
+
+                <h2>Arrow Functions</h2>
+
+                <p>
+                    Arrow functions provide a shorter way
+                    to write JavaScript functions.
+                </p>
+
+            </div>
+
+            <div class="flex-box">
+
+                <h2>Template Literals</h2>
+
+                <p>
+                    Template literals use backticks for
+                    easier string formatting.
+                </p>
+
+            </div>
+
+            <div class="flex-box">
+
+                <h2>Promises</h2>
+
+                <p>
+                    Promises are used for asynchronous
+                    programming in JavaScript.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- EXAMPLE SECTION -->
+
+        <div class="card" style="margin-top:30px;">
+
+            <h2>Example</h2>
+
+            <div class="code-box">
+
+<pre>
+&lt;script&gt;
+
+// Arrow Function
+
+const add = (a, b) =&gt; {
+
+    return a + b;
+
+};
+
+console.log(add(10, 20));
+
+// Template Literal
+
+const name = "Rajesh";
+
+console.log(`Hello ${name}`);
+
+&lt;/script&gt;
+</pre>
+
+            </div>
+
+            <br>
+
+            <h3>Output:</h3>
+
+            <p>30</p>
+
+            <p>Hello Rajesh</p>
+
+        </div>
+
+        <!-- ADVANTAGES SECTION -->
+
+        <div class="grid-layout">
+
+            <div class="card">
+
+                <h2>Advantages of ES6</h2>
+
+                <ul>
+                    <li>Cleaner syntax</li>
+                    <li>Better readability</li>
+                    <li>Improved performance</li>
+                </ul>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Responsive Design</h2>
+
+                <p>
+                    Responsive layouts improve the user
+                    experience across all devices.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Flexbox & Grid</h2>
+
+                <p>
+                    CSS Flexbox and Grid create modern
+                    responsive webpage layouts.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CONCLUSION -->
+
+        <div class="card" style="margin-top:30px;">
+
+            <h2>Conclusion</h2>
+
+            <p>
+                ES6 introduced powerful features that
+                simplified JavaScript development and
+                improved modern web application design.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <div class="footer">
+
+        Submitted By: MARAGANI RAJESH<br>
+
+    </div>
+
+</body>
+
+</html>
